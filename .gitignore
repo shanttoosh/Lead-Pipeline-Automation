@@ -1,0 +1,36 @@
+# ── Python ────────────────────────────────────────────────────────────────
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.pycache
+*.egg-info/
+dist/
+build/
+
+# ── Virtual Environment ───────────────────────────────────────────────────
+venv/
+env/
+.venv/
+
+# ── Secrets & Credentials (NEVER push these) ─────────────────────────────
+.env
+credentials/
+*.json
+service_account.json
+
+# ── Output & Logs (generated files) ──────────────────────────────────────
+output/
+logs/
+*.log
+*.csv
+
+# ── OS Files ──────────────────────────────────────────────────────────────
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ── IDE ───────────────────────────────────────────────────────────────────
+.vscode/
+.idea/
+*.swp
